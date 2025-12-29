@@ -1,0 +1,100 @@
+Q1: dA = sqrt((2-1)^2 + (1-1)^2) = 1
+    dB = sqrt((2-2)^2 + (1-2)^2) = 1
+    dC = sqrt((2-4)^2 + (1-4)^2) = 3.605
+
+the 2 closest points are A and B, the vote answers a tie so the prediction will be by alphabetic order --> cat
+
+Q2:     Pass         Fail
+
+Pass      8            3
+
+Fail      2            7
+
+Q3: D --> Weights learned during model training
+
+Q4: MSE = ((1-1)^2 + (3-3)^2 + (5-5)^2 + (9-7)^2)/4 = 1
+    y_mean = (1 + 3 + 5 + 9)/4 = 4.5
+    SSE = (y-y_pred)^2
+    SST = (y-y_mean)^2 = (1-4.5)^2 + (3-4.5)^2 + (5-4.5)^2 + (9-4.5)^2 = 35
+    R2 = 1 - SSE/SST = 1 - 4/35 = 0.885
+    adj R2 = 1 - (1-R2)*((n-1)/(n-p-1)) = 1 - (1-0.885)*((4-1)/(4-1-1)) = 0.8275
+
+Q5: Gini = 1 - (0.5^2 + 0.5^2) = 0.5
+
+    Gini_A = 1 - ((2/6)^2 + (4/6)^2) = 0.444
+    weighted_A = (2/8)*0 + (6/8)*0.444 = 0.333
+    gain_A = 0.5 - 0.333 = 0.167
+
+    Gini_B = 1 - ((1/5)^2 + (4/5)^2) = 0.32
+    weighted_B = (3/8)*0 + (5/8)*0.32 = 0.20
+    gain_B = 0.5 - 0.20 = 0.3
+
+    Gini_C = 1 - ((3/4)^2 + (1/4)^2) = 0.375
+    weighted_C = (4/8)*0.375 + (4/8)*0.375 = 0.375
+    gain_C = 0.5 - 0.375 = 0.125
+
+    Gini_D = 1 - ((3/7)^2 + (4/7)^2) = 0.489
+    weighted_D = (1/8)*0 + (7/8)*0.489 = 0.429
+    gain_D = 0.5 - 0.429 = 0.071
+
+    largest Gini gain is with B
+
+Q6: sigmoid = 1/(1+ e^-(z = w₀x₀ + w₁x₁)) = 1/(1+e^-(2-1)) = 0.731
+    so final answer is B
+
+Q7: dA = sqrt((2-1)^2 + (1-1)^2) = 1
+    dB = sqrt((2-2)^2 + (1-2)^2) = 1
+    dC = sqrt((2-4)^2 + (1-4)^2) = 3.6
+
+    the 2 closest points are A and B, prediction will be --> (10 + 20) / 2 = 15
+
+Q8: accuracy = correct/total = 12/17 = 0.705
+
+Q9: B --> Overfitting
+
+Q10: w₀x₀ + w₁x₁ + w₂x₂ + b --> 1*2 + (-1)*1 + 2*1 -3 = 0
+     since the value is zero then the point is on the surface --> C
+
+Q11: B --> Error calculated using samples not selected in bootstrap sampling
+
+Q12: B --> 2
+     the elbow starts showing on the second degree, there is small drop between 2nd degree to 3rd degree
+
+Q13: dA = sqrt((2-1)^2 + (2-2)^2 + (2-1)^2) = 1.414
+     dB = sqrt((2-2)^2 + (2-0)^2 + (2-2)^2) = 2
+     dC = sqrt((2-3)^2 + (2-3)^2 + (2-0)^2) = 2.449
+     dD = sqrt((2-0)^2 + (2-1)^2 + (2-3)^2) = 2.449
+
+     3 nearest points could be A,B and C, and also A,B and D since C and D has the same distance
+
+Q14: MSE = ((2-3)^2 + (4-5)^2 + (6-4)^2)/3 = 2
+
+Q15: mean = (4+7+10+10+13+15+15+18+20+28)/10 = 14
+     sum((x-mean)^2) = 100+49+16+16+1+1+1+16+36+196 = 432
+     n = 14
+     PSD = sqrt(sum((x-mean)^2)/n) = sqrt(432/10) = 6.57
+
+Q16: C --> The data includes input features and known output labels
+
+Q17: B --> Regression predicts continuous values while classification predicts discrete classes
+
+Q18: MSE = (2/10)*5 + (8/10)*4 = 4.2
+     A --> 4.2
+
+Q19: C --> Training is used to learn model parameters, test is used to evaluate performance on unseen data
+
+Q20: C --> Both classification and regression
+
+Q21: B --> [
+            1   4   16
+            1   8   64
+            1   10  100
+            ]
+
+Q22: B --> Increases model complexity and risk of overfitting
+
+Q23: B --> Adjusted R² penalizes models for adding features that do not improve the model significantly
+
+Q24: C --> A probability estimate
+
+Q25: B --> Accuracy
